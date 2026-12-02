@@ -1,0 +1,21 @@
+{
+ "corpus": "ng/nasarawa/acts",
+ "path": "nigeria/nasarawa/acts",
+ "acts": 3,
+ "future_branch": "future",
+ "publisher": "Nasarawa State Government",
+ "name": "Nasarawa State",
+ "code": "NG-NA",
+ "language": "en",
+ "coverage": "3 acts, 3 dated versions from 2017-05-21 to 2020-10-15; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-05-21",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Nasarawa State Government.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
